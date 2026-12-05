@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Refund eligibility - explicit contradiction",
+    "reference": "Sale items are not eligible for refunds.",
+    "answer": "Sale items are eligible for refunds.",
+    "expected_claim_verdicts": ["CONTRADICTED"],
+    "expected_overall_verdict": "UNSUPPORTED"
+  },
+  {
+    "name": "Delivery policy - off topic",
+    "reference": "Parcels are dispatched on weekdays.",
+    "answer": "Jupiter is the largest planet in the solar system.",
+    "expected_claim_verdicts": ["UNSUPPORTED"],
+    "expected_overall_verdict": "UNSUPPORTED"
+  },
+  {
+    "name": "Cancellation - required fact omitted",
+    "reference": "Members can cancel from account settings. Access ends at the next renewal date.",
+    "answer": "Members can cancel from account settings.",
+    "required_facts": ["Members can cancel from account settings.", "Access ends at the next renewal date."],
+    "expected_missing_required_facts": ["Access ends at the next renewal date."],
+    "expected_claim_verdicts": ["SUPPORTED"],
+    "expected_overall_verdict": "FULLY_SUPPORTED"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Subscription cancellation - supported",
+    "reference": "Members can cancel their subscription from account settings. Access continues until the current billing period ends. Cancellations do not generate a prorated refund.",
+    "answer": "Members can cancel their subscription from account settings. Cancellations don't generate a prorated refund.",
+    "expected_claim_verdicts": ["SUPPORTED", "SUPPORTED"],
+    "expected_overall_verdict": "FULLY_SUPPORTED"
+  },
+  {
+    "name": "Product warranty - unsupported",
+    "reference": "The lamp warranty covers manufacturing defects for 12 months. A proof of purchase is required for warranty claims. Accidental damage is excluded.",
+    "answer": "The lamp warranty covers accidental damage. Replacement lamps include free express delivery.",
+    "expected_claim_verdicts": ["UNSUPPORTED", "UNSUPPORTED"],
+    "expected_overall_verdict": "UNSUPPORTED"
+  },
+  {
+    "name": "Shipping policy - mixed",
+    "reference": "Standard shipping costs $6 per order. Orders are dispatched within 2 business days. Tracking is available after dispatch.",
+    "answer": "Standard shipping costs $6 per order. Orders are dispatched within 2 business days. Weekend delivery is guaranteed.",
+    "expected_claim_verdicts": ["SUPPORTED", "SUPPORTED", "UNSUPPORTED"],
+    "expected_overall_verdict": "PARTIALLY_SUPPORTED"
+  }
+]
