@@ -584,13 +584,7 @@ The checker may classify the claim as supported because it matches the first pas
 
 This illustrates why the implementation should be treated as a conservative verification baseline rather than a complete semantic reasoning system.
 
-## What I Would Improve Next
 
-I would evaluate a lightweight, locally hosted Natural Language Inference (NLI) model to improve semantic claim verification.
-
-An NLI model could evaluate claim-evidence pairs and distinguish between entailment, contradiction, and neutral relationships. This could improve paraphrase recognition and allow more flexible verification beyond normalized exact matching.
-
-Before relying on the model, I would evaluate it against held-out examples involving numerical changes, negation, omitted restrictions, and misleadingly similar statements. I would retain the existing deterministic regression tests and measure false-positive support rates.
 
 ## Development Approach
 
